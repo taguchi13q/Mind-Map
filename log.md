@@ -41,3 +41,20 @@ toggle-driven; Base/Bull/Bear + structure toggles).
   for the standard recalc, so an independent engine was used).
 - **Index:** added 1 note + 1 entity.
 - **Data:** public filings & consensus press (FY2025, Q2 2026, Q1 2026 10-Q).
+
+## [2026-08-10] query | Eli Lilly — private commercial settlements since 2017
+
+Researched every publicly documented settlement of a private commercial lawsuit
+involving Eli Lilly (plaintiff and defendant), Jan 2017–Aug 2026, per
+user-confirmed scope (no government cases, no verdicts). Deliverable:
+`research/Eli-Lilly-Settlements.xlsx` (Settlements / Context / Sources tabs).
+- **Found (6):** Cialis unit-dose patents (E.D. Va. 2017), Forteo v. Teva
+  (S.D. Ind. 2018), Alimta v. Eagle (D. Del. 2019), In re Insulin Pricing
+  ($13.5mm 2023, terminated 2024), Totality MediSpa (D.S.C. 2024),
+  Mangoceuticals ($20k, N.D. Tex. 2025).
+- **Context tab:** Emgality verdict, Adocia arbitration, Axiron MDL (personal
+  injury), pending Forteo breach suit & tirzepatide campaign, exclusions.
+- **Note created:** `wiki/notes/eli-lilly-settlements.md`
+- **Entity created:** `wiki/entities/eli-lilly.md`
+- **Build script:** `research/build_lilly_settlements.py`
+- **Index:** added 1 note + 1 entity.

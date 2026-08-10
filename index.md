@@ -4,7 +4,7 @@ The content catalog of this wiki — every page, linked and summarized. **Read t
 first when answering a query**, then drill into the relevant pages. Updated on
 every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 
-**Stats:** 1 source · 5 entities · 4 concepts · 1 note · last updated 2026-08-10
+**Stats:** 1 source · 6 entities · 4 concepts · 2 notes · last updated 2026-08-10
 
 ---
 
@@ -27,6 +27,7 @@ every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 | [[obsidian\|Obsidian]] | Markdown editor used as the reading/browsing IDE. | 0001 |
 | [[qmd]] | Local hybrid-search engine for markdown at scale. | 0001 |
 | [[alkami-technology\|Alkami Technology (ALKT)]] | Cloud digital-banking SaaS; subject of the LBO model. | — |
+| [[eli-lilly\|Eli Lilly]] | Pharma major (LLY); subject of the settlements research. | — |
 
 ## Concepts
 
@@ -42,3 +43,4 @@ every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 | Page | One-liner | Date |
 |------|-----------|------|
 | [[alkami-alkt-lbo\|Alkami (ALKT) — LBO Model]] | Fully-linked, toggle-driven take-private LBO (`models/Alkami-ALKT-LBO.xlsx`); base ~2.5x / ~20% IRR. | 2026-08-10 |
+| [[eli-lilly-settlements\|Eli Lilly — settlements since 2017]] | Six private commercial lawsuit settlements, claimed vs. settled (`research/Eli-Lilly-Settlements.xlsx`). | 2026-08-10 |
