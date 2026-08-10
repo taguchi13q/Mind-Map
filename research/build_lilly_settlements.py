@@ -27,7 +27,8 @@ ws.sheet_view.showGridLines = False
 ws["A1"] = "Eli Lilly - private commercial lawsuit settlements, January 2017 to August 2026"
 ws["A1"].font = f(bold=True, size=14)
 ws["A2"] = ("Scope: Lilly as plaintiff or defendant · negotiated settlements only (verdicts, arbitrations, "
-            "government cases and pending suits are on the Context tab) · compiled August 10, 2026 from public reporting and SEC filings")
+            "government cases and pending suits are on the Context tab) · window matches David Ricks' tenure as CEO "
+            "(January 2017 to present) · compiled August 10, 2026 from public reporting and SEC filings")
 ws["A2"].font = f(italic=True, size=9, color=NOTE_GREY)
 
 headers = ["Case", "Lilly's role", "Claim type", "Court and location", "Judge", "Suit filed",
@@ -170,6 +171,15 @@ sections = [
          "$183 million. A verdict in a government-program case - excluded on both grounds."),
     ]),
     ("Pending as of August 2026 - no settlement", [
+        ("Nektar Therapeutics v. Lilly - rezpegaldesleukin collaboration",
+         "Nektar sued Lilly on August 7, 2023 in the Northern District of California (No. 3:23-cv-03943, Judge James Donato), "
+         "alleging breach of contract, negligent misrepresentation and unfair competition: after buying Dermira (a competing "
+         "atopic-dermatitis drug) for about $1.1 billion, Lilly allegedly botched the analysis of rezpeg's eczema and psoriasis "
+         "trial data and schemed to bury the drug before returning it. No dollar amount is pleaded publicly - damages to be proven "
+         "at trial; Nektar's later positive phase 2b results (stock up ~287%) strengthen its lost-value story. Lilly's countersuit "
+         "(confidentiality breach and defamation) was voluntarily dismissed. Trial is set for September 8, 2026 with a pretrial "
+         "conference August 13, 2026 - not settled as of this compilation, but a courthouse-steps settlement is a live possibility. "
+         "If it settles, it becomes the closest breach-of-contract comp in this set - worth re-checking."),
         ("Teva v. Lilly - Forteo settlement breach",
          "Teva sued Lilly in November 2024 in the Southern District of Indiana (Judge Matthew Brookman), alleging Lilly breached the "
          "January 2018 Forteo settlement by using a later three-year FDA exclusivity to delay Teva's generic. Dismissed in 2025; the "
@@ -177,7 +187,8 @@ sections = [
         ("Tirzepatide compounding and telehealth campaign",
          "Lilly's April 2025 suits against telehealth sellers (Mochi Health, Fella Health, Henry Meds and others) and compounding "
          "pharmacies (Strive, Empower) remain pending; the suit against Willow Health was dismissed in September 2025 in the Central "
-         "District of California (Judge Andre Birotte Jr.). More suits and settlements are likely - worth re-checking dockets."),
+         "District of California (Judge Andre Birotte Jr.). A compounder has also sued Lilly and Novo Nordisk claiming they "
+         "suppressed GLP-1 competition - also pending. More suits and settlements are likely - worth re-checking dockets."),
         ("Insulin pricing litigation, continued",
          "After the $13.5 million deal was scrapped, the New Jersey consumer case continues, and a separate MDL (No. 3080) consolidates "
          "payer and state-entity insulin-pricing suits. No Lilly settlement in the private tracks as of August 2026."),
@@ -224,6 +235,7 @@ sources = [
     ("MangoRx settlement", "Mangoceuticals 10-Q filings, FY2025 (SEC EDGAR) - $20,000 payment, confidential settlement and mutual release dated June 23, 2025; Mangoceuticals 8-K, October 2024 (complaint filed October 31, 2024, N.D. Tex.)"),
     ("Emgality verdict history", "FiercePharma trial and appeal coverage; Pearce IP, April 16, 2026 ('Teva's US$176.5M damages award reinstated'); Bloomberg Law"),
     ("Forteo breach suit (pending)", "Teva Pharmaceuticals USA v. Eli Lilly, No. 25-2125 (7th Cir., July 13, 2026); The Indiana Lawyer, July 2026; Law360"),
+    ("Nektar suit (pending)", "Nektar Therapeutics v. Eli Lilly, No. 3:23-cv-03943 (N.D. Cal., Judge James Donato), filed August 7, 2023 (CourtListener docket; N.D. Cal. case page); STAT News and FierceBiotech, August 2023; BioSpace; Drug Discovery Trends on the phase 2b results and September 8, 2026 trial date"),
     ("Compounding campaign", "Lilly investor releases, September-October 2023, June 2024, April 2025; CNBC, April 2025; BioSpace; Holland & Knight client alert, June 2025; Lengea Law on the Willow Health dismissal, September 2025"),
     ("Axiron MDL (context)", "Lexis Legal News, 'Global Settlement Reached In Eli Lilly Axiron Testosterone Injury Cases'; Drugwatch, January 2018; MDL 2545 (N.D. Ill., Judge Matthew Kennelly)"),
     ("Adocia arbitration (context)", "Adocia and Lilly press disclosures on ICC awards, 2018 and 2021"),

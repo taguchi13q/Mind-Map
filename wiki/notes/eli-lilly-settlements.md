@@ -17,6 +17,8 @@ lawsuit involving [[eli-lilly|Eli Lilly]] (as plaintiff or defendant), January
 
 Plaintiff **and** defendant · negotiated settlements only (no verdicts or
 arbitral awards) · private commercial suits only (no DOJ/EEOC/state-AG cases).
+Window matches David Ricks' tenure as Lilly CEO (January 2017–present) — the
+user's purpose is historical settlement comps for the Ricks era.
 
 ## The six settlements found
 
@@ -34,6 +36,10 @@ arbitral awards) · private commercial suits only (no DOJ/EEOC/state-AG cases).
 - Teva's Emgality patent **verdict** ($176.5mm, reinstated by Fed. Cir. Apr 2026) — contested, not settled.
 - Adocia ICC **arbitration** ($11.6mm award vs ~$1bn+ claimed).
 - Axiron testosterone MDL global settlement (confidential) — personal injury, outside commercial scope.
+- **Nektar v. Lilly** (rezpegaldesleukin, 3:23-cv-3943 N.D. Cal., Judge Donato,
+  filed Aug 2023) — breach of contract over botched trial-data analysis; **not
+  settled**: trial set Sept 8, 2026. If it settles it becomes the closest
+  breach-of-contract comp in the set.
 - Teva's Forteo breach-of-contract suit revived by 7th Cir. July 2026 — pending.
 - 2025 tirzepatide telehealth/compounder suits — mostly pending; Willow Health dismissed Sept 2025.
 

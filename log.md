@@ -58,3 +58,12 @@ user-confirmed scope (no government cases, no verdicts). Deliverable:
 - **Entity created:** `wiki/entities/eli-lilly.md`
 - **Build script:** `research/build_lilly_settlements.py`
 - **Index:** added 1 note + 1 entity.
+
+## [2026-08-10] query | Lilly settlements — Nektar follow-up & CEO-tenure framing
+
+User asked about the Nektar lawsuit and clarified the Jan-2017 window tracks
+David Ricks' CEO tenure. Verified: Nektar v. Lilly (3:23-cv-3943, N.D. Cal.,
+Judge Donato, filed 2023-08-07) is NOT settled — trial set 2026-09-08. Added a
+detailed pending entry to the workbook Context tab (+ compounder antitrust suit
+one-liner), CEO-tenure framing to the scope line, and Nektar sources. No new
+settlements found in re-sweep. Updated `wiki/notes/eli-lilly-settlements.md`.
