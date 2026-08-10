@@ -76,7 +76,18 @@ rows = [
      "December 13, 2019",
      "No cash disclosed. Mutual release of all claims. Eagle allowed a limited launch of Pemfexy (about a three-week supply) on February 1, 2022 and uncapped entry from April 1, 2022; Eagle dropped its antitrust suit",
      "Lilly sued Eagle over its ready-to-dilute pemetrexed alternative to Alimta; Eagle countersued alleging anticompetitive conduct. Global settlement resolved both cases before decision. Closed; Pemfexy launched February 2022."],
-    # 4 Insulin pricing
+    # 4 Taltz / Genentech-Novartis
+    ["Taltz patent disputes with Genentech, later Novartis (Genentech v. Lilly, S.D. Cal.; parallel European actions)",
+     "Defendant",
+     "Patent infringement (defense); patentee demanded royalties on Taltz",
+     "U.S. District Court, Southern District of California (San Diego), plus German and other European courts",
+     "Dana M. Sabraw (S.D. Cal.)",
+     "July 2018 (U.S.); European actions followed",
+     "Royalties on Taltz (ixekizumab) sales demanded under the IL-17A/F antibody patent - no public dollar figure; Taltz was a $2 billion-plus per year franchise, so exposure was material",
+     "January 2021 (Germany); October 2022 (global)",
+     "Cashless. January 2021 settlement withdrew and concluded the German litigation; October 2022 cashless settlement and mutual release with Novartis - mutual releases for past claims and covenants not to sue over Taltz and the patents Novartis had purchased from Genentech. Zero dollars changed hands",
+     "Genentech sued Lilly in 2018 claiming Taltz infringed its newly issued IL-17A/F heterodimer antibody patent; Novartis (maker of rival Cosentyx) later bought the patents and continued enforcement. Lilly fought back hard - won a PTAB post-grant review invalidating claims and a UK revocation - and Swiss competition authorities raided Novartis over the enforcement campaign. Lilly exited paying nothing. Closed."],
+    # 5 Insulin pricing
     ["Insulin pricing consumer class action (In re Insulin Pricing Litigation, No. 3:17-cv-00699; first complaint Chaires v. Novo Nordisk et al.)",
      "Defendant (with Novo Nordisk and Sanofi)",
      "Consumer protection / RICO (RICO counts dismissed 2019); alleged price-fixing-style scheme with PBMs",
@@ -87,7 +98,7 @@ rows = [
      "May 26, 2023 (terminated April 12, 2024)",
      "$13.5 million cash plus a four-year $35 per month out-of-pocket cap on Lilly insulins (Humalog, Humulin, Basaglar); plaintiffs' experts valued the cap above $500 million. Settlement terminated by joint stipulation after class certification was denied in January 2024",
      "Diabetes patients alleged Lilly and rivals inflated insulin list prices while rebating PBMs for formulary placement. Lilly settled after cutting insulin prices in March 2023, but the deal was scrapped when the court declined to certify settlement classes. Underlying litigation continues (see Context tab)."],
-    # 5 Totality
+    # 6 Totality
     ["Compounded tirzepatide suit against Totality MediSpa",
      "Plaintiff",
      "Trademark infringement, false advertising, unfair competition (Lanham Act and state law)",
@@ -98,7 +109,7 @@ rows = [
      "May 2024 (announced June 2024)",
      "Undisclosed monetary payment to Lilly plus permanent restrictions: no use of Lilly branding, no claims of selling genuine or FDA-approved Mounjaro/Zepbound, mandatory non-FDA-approval disclaimers, adverse-event reporting to FDA",
      "Part of Lilly's first wave (September-October 2023) of suits against med spas and wellness centers selling compounded 'Mounjaro/Zepbound.' First publicly announced settlement of the campaign. Closed."],
-    # 6 MangoRx
+    # 7 MangoRx
     ["False advertising suit against Mangoceuticals (MangoRx)",
      "Plaintiff",
      "False advertising (Lanham Act)",
@@ -130,6 +141,67 @@ ws.merge_cells(start_row=note_r, start_column=1, end_row=note_r + 1, end_column=
 ws.cell(row=note_r, column=1).alignment = Alignment(wrap_text=True, vertical="top")
 
 ws.freeze_panes = "A5"
+
+# -------------------------------------------------------------- nektar watch
+nw = wb.create_sheet("Nektar watch")
+nw.sheet_view.showGridLines = False
+nw.column_dimensions["A"].width = 30
+nw.column_dimensions["B"].width = 105
+
+nw["A1"] = "Nektar v. Lilly - settlement watch"
+nw["A1"].font = f(bold=True, size=13)
+nw["A2"] = ("Nektar Therapeutics v. Eli Lilly & Co., No. 3:23-cv-03943, N.D. California, Judge James Donato. "
+            "Purpose of this tab: everything relevant to handicapping a settlement, as of August 10, 2026. Not investment or legal advice.")
+nw["A2"].font = f(italic=True, size=9, color=NOTE_GREY)
+
+nw_sections = [
+    ("Case timeline", [
+        ("July 2017", "Lilly-Nektar collaboration on rezpegaldesleukin (NKTR-358): $150 million upfront to Nektar, up to $250 million in milestones, plus royalties. Lilly led development and funding."),
+        ("September 2022", "Lilly presents phase 1b atopic dermatitis data showing rezpeg missed statistical significance."),
+        ("April 2023", "Lilly terminates the collaboration and returns rezpeg rights to Nektar."),
+        ("August 7, 2023", "After obtaining raw data files, Nektar concludes Lilly miscalculated the efficacy data (drug actually hit significance) and sues: breach of contract, breach of implied covenant of good faith, negligent misrepresentation, unfair competition. Damages 'to be proven at trial' - no pleaded dollar figure."),
+        ("2024", "Lilly's motion to dismiss denied; Lilly answers and counterclaims (breach of confidentiality provisions, defamation). Lilly admits the data were incorrectly calculated for both the atopic dermatitis and psoriasis trials, while denying Nektar's lupus-trial recruitment allegations."),
+        ("October 7, 2025", "Court grants Lilly's motion to voluntarily dismiss its own counterclaims with prejudice - Lilly abandons its offensive claims."),
+        ("October 27, 2025", "Original trial date, postponed by the federal government shutdown."),
+        ("March 18, 2026", "Lilly's motion for summary judgment denied - Nektar's claims survive to a jury. Other pretrial motions pending."),
+        ("August 13, 2026", "Pretrial conference (this week as of compilation)."),
+        ("September 8, 2026", "Jury trial begins, San Francisco."),
+    ]),
+    ("Damages architecture", [
+        ("Contract components", "Unpaid milestone payments (contract provided up to $250 million), lost royalties on rezpeg, and Lilly's abandoned development funding obligations."),
+        ("Lost-value component", "Nektar alleges Lilly's mishandling destroyed years of program value while rezpeg was actually working. Nektar's June 2025 phase 2b win (stock up roughly 287%) and subsequent phase 3 start in atopic dermatitis strengthen the story that the asset was valuable and the delay costly."),
+        ("No pleaded number", "The complaint deliberately pleads damages to be proven at trial. Plaintiff-side framing at trial plausibly reaches into the billions once lost program value is argued; Lilly will anchor to unpaid milestones."),
+    ]),
+    ("Settlement handicapping from the comps in this workbook", [
+        ("Lilly's revealed preference as damages defendant", "Fight, don't pay: Emgality - fought a $176.5 million verdict through JMOL and appeal, still contesting after April 2026 reinstatement; Adocia - arbitrated a $1 billion-plus claim down to an $11.6 million award (about 1 cent on the dollar); UroPep - took a $20 million verdict rather than settle; insulin pricing - let a signed $13.5 million deal die and kept litigating; Streck - fighting a $183 million judgment. Lilly has never paid a large disclosed commercial settlement in the Ricks era."),
+        ("When Lilly does settle as defendant", "Small or zero cash: Taltz - cashless mutual release after grinding the patentee down; insulin - $13.5 million cash was the headline number. Lilly settles when it can pay with something other than money (releases, licenses, caps)."),
+        ("Eleventh-hour precedent", "Cialis settled days before trial in 2017. Lilly is willing to hold out to the courthouse steps and deal only when trial risk is fully crystallized - which is exactly the window Nektar is in now (pretrial conference August 13, trial September 8)."),
+        ("What is different this time", "Three factors cut against Lilly's usual fight-it posture: (1) Lilly has already admitted the central factual predicate - the data were miscalculated; (2) summary judgment was denied, so a jury will hear a sympathetic David-vs-Goliath narrative with a validated drug; (3) willfulness-flavored allegations (scheme to bury a partner's drug after buying a competitor) carry punitive risk under California unfair-competition law. A confidential pre-verdict settlement is more plausible here than in any prior Lilly commercial case in this window."),
+        ("Plausible settlement shapes", "If it settles: cash well below Nektar's trial ask but above nuisance level (the unpaid-milestone layer, up to $250 million, is the natural anchoring zone), possibly paired with non-cash consideration Lilly prefers - reinstated milestones or royalties, rights transfers, or even acquisition. Buyout rumors (shares spiked about 12% on Lilly-buyout chatter) show the market already prices an M&A-style resolution as one path."),
+    ]),
+    ("Signals checklist - what would telegraph a settlement", [
+        ("Docket signals", "Referral to a magistrate settlement conference or private mediation; joint stipulations to continue the trial date; sudden withdrawal of pretrial motions; a bare 'notice of settlement' docket entry. Watch the docket around the August 13 pretrial conference."),
+        ("Disclosure signals", "Lilly's Q3 2026 10-Q contingency note shifting from defending vigorously to accrual language (a loss that is probable and reasonably estimable means a number is being booked); any Nektar 8-K; Nektar suddenly resolving its own securities class action (filed April 2026 over trial-defect disclosures) can also hint at a cleanup for a deal."),
+        ("Market signals", "Unusual NKTR volume or options activity; renewed buyout chatter naming Lilly. Nektar is small enough that any settlement is highly material to it and immaterial to Lilly - classic asymmetry that gets deals done quietly."),
+        ("Access limitation", "This compilation could not read Lilly's own Q2 2026 contingency note directly (SEC and docket sites blocked from this environment; content obtained via search excerpts of Nektar's filings instead). Before acting, pull Lilly's 10-Q note 'Contingencies' and the live PACER docket - those two documents are the highest-value primary checks."),
+    ]),
+]
+
+r = 4
+for title, items in nw_sections:
+    nw.cell(row=r, column=1, value=title).font = f(bold=True, size=11)
+    nw.cell(row=r, column=1).fill = PatternFill("solid", fgColor=HDR_FILL)
+    nw.cell(row=r, column=2).fill = PatternFill("solid", fgColor=HDR_FILL)
+    r += 1
+    for name, desc in items:
+        nw.cell(row=r, column=1, value=name).font = f(bold=True, size=9)
+        nw.cell(row=r, column=1).alignment = Alignment(vertical="top", wrap_text=True)
+        c = nw.cell(row=r, column=2, value=desc)
+        c.font = f(size=9)
+        c.alignment = Alignment(vertical="top", wrap_text=True)
+        nw.row_dimensions[r].height = 50
+        r += 1
+    r += 1
 
 # ------------------------------------------------------------- context sheet
 cx = wb.create_sheet("Context")
@@ -235,7 +307,8 @@ sources = [
     ("MangoRx settlement", "Mangoceuticals 10-Q filings, FY2025 (SEC EDGAR) - $20,000 payment, confidential settlement and mutual release dated June 23, 2025; Mangoceuticals 8-K, October 2024 (complaint filed October 31, 2024, N.D. Tex.)"),
     ("Emgality verdict history", "FiercePharma trial and appeal coverage; Pearce IP, April 16, 2026 ('Teva's US$176.5M damages award reinstated'); Bloomberg Law"),
     ("Forteo breach suit (pending)", "Teva Pharmaceuticals USA v. Eli Lilly, No. 25-2125 (7th Cir., July 13, 2026); The Indiana Lawyer, July 2026; Law360"),
-    ("Nektar suit (pending)", "Nektar Therapeutics v. Eli Lilly, No. 3:23-cv-03943 (N.D. Cal., Judge James Donato), filed August 7, 2023 (CourtListener docket; N.D. Cal. case page); STAT News and FierceBiotech, August 2023; BioSpace; Drug Discovery Trends on the phase 2b results and September 8, 2026 trial date"),
+    ("Nektar suit (pending)", "Nektar Therapeutics v. Eli Lilly, No. 3:23-cv-03943 (N.D. Cal., Judge James Donato), filed August 7, 2023 (CourtListener docket; N.D. Cal. case page); Nektar 10-Q for Q1 2026 (SEC EDGAR, nktr-20260331) - counterclaims dismissed with prejudice October 7, 2025, summary judgment denied March 18, 2026; STAT News and FierceBiotech, August 2023; BioSpace on the July 2017 deal terms ($150M upfront, up to $250M milestones) and Lilly-buyout rumors; Drug Discovery Trends on the phase 2b results, Lilly's data-miscalculation admission, and the September 8, 2026 trial date"),
+    ("Taltz settlements", "Lilly 10-K FY2021 and FY2022 legal proceedings notes (SEC EDGAR): January 2021 German withdrawal, October 2022 cashless settlement and mutual release with Novartis; Genentech v. Lilly complaint, July 2018, S.D. Cal., Judge Dana M. Sabraw (Goodwin, Big Molecule Watch); FiercePharma, 'Roche demands royalties on Lilly's psoriasis drug Taltz'; Lexology on Novartis dropping IP actions after Swiss competition raids"),
     ("Compounding campaign", "Lilly investor releases, September-October 2023, June 2024, April 2025; CNBC, April 2025; BioSpace; Holland & Knight client alert, June 2025; Lengea Law on the Willow Health dismissal, September 2025"),
     ("Axiron MDL (context)", "Lexis Legal News, 'Global Settlement Reached In Eli Lilly Axiron Testosterone Injury Cases'; Drugwatch, January 2018; MDL 2545 (N.D. Ill., Judge Matthew Kennelly)"),
     ("Adocia arbitration (context)", "Adocia and Lilly press disclosures on ICC awards, 2018 and 2021"),

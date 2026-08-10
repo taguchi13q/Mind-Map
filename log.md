@@ -67,3 +67,16 @@ Judge Donato, filed 2023-08-07) is NOT settled — trial set 2026-09-08. Added a
 detailed pending entry to the workbook Context tab (+ compounder antitrust suit
 one-liner), CEO-tenure framing to the scope line, and Nektar sources. No new
 settlements found in re-sweep. Updated `wiki/notes/eli-lilly-settlements.md`.
+
+## [2026-08-10] query | Lilly settlements — max-confidence pass & Nektar watch
+
+Deep pass via SEC-EDGAR-restricted searches (direct sec.gov/PACER access
+egress-blocked): swept Lilly 10-K legal-proceedings notes FY2019–FY2022 and
+Nektar's Q1 2026 10-Q. Found a missed 7th settlement: Taltz patents
+(Genentech→Novartis, S.D. Cal. Judge Sabraw + Europe) — Jan 2021 German
+withdrawal, Oct 2022 cashless global mutual release. Added a dedicated
+"Nektar watch" tab: timeline (counterclaims dismissed w/ prejudice 2025-10-07,
+Lilly SJ denied 2026-03-18, trial 2026-09-08, pretrial conf 2026-08-13), Lilly's
+admitted data miscalculation, damages architecture, comps-based settlement
+handicapping, and a signals checklist. Purpose: user is telegraphing a
+potential Nektar settlement. Workbook now 4 tabs; wiki note updated.
