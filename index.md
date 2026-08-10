@@ -4,7 +4,7 @@ The content catalog of this wiki — every page, linked and summarized. **Read t
 first when answering a query**, then drill into the relevant pages. Updated on
 every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 
-**Stats:** 1 source · 4 entities · 4 concepts · 0 notes · last updated 2026-06-30
+**Stats:** 1 source · 5 entities · 4 concepts · 1 note · last updated 2026-08-10
 
 ---
 
@@ -26,6 +26,7 @@ every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 | [[memex\|Memex]] | 1945 personal knowledge store with associative trails. | 0001 |
 | [[obsidian\|Obsidian]] | Markdown editor used as the reading/browsing IDE. | 0001 |
 | [[qmd]] | Local hybrid-search engine for markdown at scale. | 0001 |
+| [[alkami-technology\|Alkami Technology (ALKT)]] | Cloud digital-banking SaaS; subject of the LBO model. | — |
 
 ## Concepts
 
@@ -38,4 +39,6 @@ every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 
 ## Notes
 
-_None yet. Filed query outputs (comparisons, analyses) will appear here._
+| Page | One-liner | Date |
+|------|-----------|------|
+| [[alkami-alkt-lbo\|Alkami (ALKT) — LBO Model]] | Fully-linked, toggle-driven take-private LBO (`models/Alkami-ALKT-LBO.xlsx`); base ~2.5x / ~20% IRR. | 2026-08-10 |

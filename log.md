@@ -25,3 +25,19 @@ Source `0001` (`raw/0001-llm-wiki-pattern.md`) — the founding idea file.
 - **Index:** added source, 4 entities, 4 concepts.
 - **Contradictions:** none (foundational source).
 - Pages touched: 11 (1 source + 8 topic + overview + index).
+
+## [2026-08-10] query | Alkami (ALKT) — fully-linked LBO model
+
+Built an illustrative take-private LBO model for Alkami Technology (ALKT) on
+request. Deliverable: `models/Alkami-ALKT-LBO.xlsx` (7 tabs, fully-linked,
+toggle-driven; Base/Bull/Bear + structure toggles).
+- **Note created:** `wiki/notes/alkami-alkt-lbo.md`
+- **Entity created:** `wiki/entities/alkami-technology.md`
+- **Model:** entry FY2026E (guidance) at 30% premium / 5.0x EV/rev, 35% debt;
+  5-yr hold to FY2031E on street-consensus glide path. Base ≈ 2.5x MOIC / ~20% IRR.
+- **Build scripts:** `models/build_lbo.py`, `models/verify_and_bake.py`.
+- **Validation:** verified with the `formulas` engine — 0 error cells, Sources = Uses,
+  all toggles propagate; cached values baked in (sandbox LibreOffice/Java unavailable
+  for the standard recalc, so an independent engine was used).
+- **Index:** added 1 note + 1 entity.
+- **Data:** public filings & consensus press (FY2025, Q2 2026, Q1 2026 10-Q).
