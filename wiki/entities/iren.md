@@ -38,9 +38,9 @@ financing structure, not the operations, is where most of the story sits.
 ## Financing
 
 See [[iren-capital-structure]] for the full instrument-by-instrument breakdown.
-The short version: ~$6.35bn of unsecured convertible notes at the parent, a
-$3.65bn investment-grade secured GPU facility at an isolated subsidiary, and a
-$6bn ATM equity program.
+The short version: ~$6.75bn of unsecured convertible notes at the parent, a
+$3.65bn investment-grade secured GPU facility (both legs due Dec 31, 2031) at an
+isolated subsidiary, and a $6bn ATM equity program.
 
 ## Fiscal calendar
 

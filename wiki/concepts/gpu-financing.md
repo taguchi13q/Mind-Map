@@ -39,10 +39,14 @@ can be too — even when the sponsor is not.
 ## Worked example: IREN's Hardware 3 facility
 
 [[iren|IREN]]'s $3.65bn facility (closed June 1, 2026) is the reference
-transaction — see [[iren-capital-structure]] for full terms. $2.10bn private
-placement plus a $1.55bn DDTL, 6.00% blended cost of debt, rated **Fitch A /
-DBRS A (low)**, secured on the GPUs, the subsidiary's equity and the Microsoft
-cash flows. Reported as the highest publicly rated GPU financing announced and
+transaction — see [[iren-capital-structure]] for full terms. $2.10bn of 5.96%
+senior notes due Dec 31, 2031 plus a $1.55bn DDTL at term SOFR + 2.25% sharing
+that maturity, 6.00% blended cost of debt, rated **Fitch A / DBRS A (low)**,
+secured on the GPUs, the subsidiary's equity and the Microsoft cash flows.
+Note the **contract-matched tenor**: the debt matures Dec 31, 2031 *or earlier
+if the final Microsoft service fee is paid first* — the borrowing is sized to
+expire with the cash flow that services it, which is what makes the ring-fence
+underwritable. Reported as the highest publicly rated GPU financing announced and
 the first done in the U.S. private placement market.
 
 ## The two costs, kept straight

@@ -39,21 +39,26 @@ Total funded debt is roughly **$10bn** once the GPU facility is fully drawn
 | 2031 | 0.00% | Jul 1, 2031 | $1,000.0m | Zero-coupon |
 | 2032 | 0.25% | Jun 1, 2032 | $1,150.0m | Dec 2025 deal ($1.0bn + $150m greenshoe) |
 | 2033A | 1.00% | Jun 1, 2033 | $1,150.0m | Dec 2025 deal ($1.0bn + $150m greenshoe) |
-| 2033B | 1.00% | Dec 1, 2033 | $2,600.0m | Priced May 12, 2026; settled May 14, 2026 |
+| 2033B | 1.00% | Dec 1, 2033 | $3,000.0m | Priced May 12, 2026 at $2.6bn; closed May 14, 2026 at $3.0bn after full $400m greenshoe |
 
 - **Subtotal at March 31, 2026:** $3,745.7m principal ($3.69bn carrying value).
-- **Pro-forma including the May 2026 2033B notes: ~$6,345.7m principal.**
+- **Pro-forma including the May 2026 2033B notes: ~$6,745.7m principal.**
 - Weighted-average cash coupon is very low — roughly **0.7%** — because the
   2031/2032/2033 series price at 0–1.00%. IREN is paying for capital in
   optionality, not interest.
 
-### The May 2026 2033B notes ($2.6bn)
-- Upsized from $2.0bn. Senior unsecured, 1.00%, matures Dec 1, 2033.
+### The May 2026 2033B notes ($3.0bn)
+- Marketed at $2.0bn, priced May 12 at **$2.6bn**, closed May 14 at **$3.0bn**
+  after the initial purchasers fully exercised a **$400m greenshoe**. Net
+  proceeds ~$2.96bn. Senior unsecured, 1.00%, matures Dec 1, 2033.
 - Initial conversion rate 13.6848 shares per $1,000 → **conversion price
   ~$73.07**, a 32.5% premium to the $55.15 close on May 11, 2026.
-- **Capped call** cost $174.5m of proceeds; cap price **$110.30** (100% premium).
-  Effectively pushes economic dilution out to $110.30.
+- **Capped call** cost **$201.3m** at the final deal size (quoted as $174.5m at
+  the $2.6bn pricing); cap price **$110.30** (100% premium). Effectively pushes
+  economic dilution out to $110.30.
 - Proceeds: capped calls plus general corporate purposes / working capital.
+- **Watch the deal size in coverage** — the widely syndicated headline is the
+  $2.6bn *pricing* release; the *closing* release two days later is $3.0bn.
 
 ### The December 2025 refinancing (worth understanding)
 A single coordinated three-legged trade on Dec 3, 2025:
@@ -76,10 +81,22 @@ convert stack to strikes of $73+.
 Closed **June 1, 2026**, at subsidiary **IE US Hardware 3 LLC**, to fund the
 Microsoft AI Cloud contract. This is the centerpiece.
 
+Financing agreements dated **May 29, 2026**. Joint lead arrangers and
+bookrunners **Goldman Sachs Bank USA** and **JPMorgan Chase Bank, N.A.**;
+CSC Delaware Trust Company as administrative agent.
+
 **Structure**
-- **$2.10bn U.S. private placement** — fixed rate, equivalent to **SOFR + 2.13%**
-- **$1.55bn delayed draw term loan (DDTL)** — floating, **SOFR + 2.25%**,
-  drawable in tranches until **May 29, 2027**
+- **$2.10bn U.S. private placement** — Hardware 3's **5.96% senior notes due
+  December 31, 2031**, issued under a note purchase agreement. The press release
+  quotes the rate as "equivalent to SOFR + 2.13%"; the actual fixed coupon is
+  **5.96%**. Amortizes by tranche on agreed schedules.
+- **$1.55bn delayed draw term loan (DDTL)** — floating, **term SOFR + 2.25%**,
+  also maturing **December 31, 2031**. Amortizes on agreed schedules.
+- **Availability:** both the notes and the DDTL can be drawn until
+  **May 29, 2027**.
+- **Maturity:** **December 31, 2031** for both legs — or earlier, if the final
+  service fee under the Microsoft contract is paid in full first. The debt is
+  sized to die with the contract it funds.
 - **Blended cost of debt: 6.00%**
 
 **Ratings** — **Fitch A** and **DBRS A (low)**. Billed as the highest publicly
@@ -122,7 +139,9 @@ Microsoft deal. Better terms as IREN's counterparty set broadens.
 
 ## What to watch
 
-- **The DDTL draw schedule** — $1.55bn undrawn capacity expiring May 29, 2027.
+- **The DDTL draw schedule** — $1.55bn of capacity expiring May 29, 2027, against
+  a fixed Dec 31, 2031 maturity: every month of delay in drawing shortens the
+  amortization runway rather than extending the tenor.
 - **Whether the Hardware 3 template repeats.** If the NVIDIA and July 2026
   contracts get their own ring-fenced A-rated facilities, IREN has found a
   repeatable, non-dilutive way to fund GPU capex — arguably the single most
@@ -136,7 +155,10 @@ Microsoft deal. Better terms as IREN's counterparty set broadens.
 - **Market cap figures conflict badly** across aggregators — one source reports
   $21.43bn as of June 22, 2026 and $12.02bn as of July 17, 2026. Both are cited
   by the same aggregator; at least one is wrong or mislabeled. Not relied on here.
-- Some coverage describes the May 2026 $2.6bn deal as "the 2033 notes,"
+- **Deal-size trap:** the May 2026 convert is widely reported as $2.6bn (the
+  pricing release). It closed at **$3.0bn** after a fully exercised $400m
+  greenshoe. Corrected here on 2026-08-25.
+- Some coverage describes the May 2026 deal as "the 2033 notes,"
   conflating it with the Dec 2025 1.00% 2033A notes. They are **separate series**
   with different maturities (Jun 1, 2033 vs Dec 1, 2033) and different strikes.
 - A "debt-to-equity of 0.34" figure circulates in coverage; it predates the
@@ -170,3 +192,5 @@ Worth ingesting into `raw/` to put this on a citable footing:
 - [IREN Signs $2.8bn in New Customer Contracts (Jul 20, 2026)](https://www.globenewswire.com/news-release/2026/07/20/3329624/0/en/IREN-Signs-2-8bn-in-New-Customer-Contracts-with-Leading-AI-Developers-Raises-2026-ARR-Target-to-over-4bn.html)
 - [IREN increases ATM to $6 billion (Mar 4, 2026)](https://www.investing.com/news/sec-filings/iren-limited-increases-ordinary-share-offering-to-6-billion-under-sales-agreement-93CH-4542550)
 - [IE US Hardware 3 LLC financing agreements 8-K (May 2026)](https://www.sec.gov/Archives/edgar/data/1878848/000114036126023427/ef20075181_8k.htm)
+- [IREN Closes $3.0 Billion Convertible Notes Offering (May 14, 2026)](https://www.sec.gov/Archives/edgar/data/1878848/000114036126021285/ef20073507_ex99-1.htm)
+- [Iren Ltd subsidiary secures $3.6 billion financing for GPU infrastructure](https://www.investing.com/news/sec-filings/iren-ltd-subsidiary-secures-36-billion-financing-for-gpu-infrastructure-93CH-4718871)

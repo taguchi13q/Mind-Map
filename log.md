@@ -46,3 +46,19 @@ and company press releases) rather than from `raw/`.
 - **Data gaps recorded:** no `raw/` sources yet — the FY26 Q3 10-Q, FY2025 10-K,
   the Jun 1 2026 GPU financing release and the Hardware 3 8-K should be ingested.
 - Pages touched: 5 (2 created topic pages + 1 note + overview + index).
+
+## [2026-08-25] query | IREN — GPU financing maturity (follow-up)
+
+Follow-up question: when does the $2.1bn private placement mature? Answered from
+the May 29, 2026 8-K; two corrections applied to `wiki/notes/iren-capital-structure.md`.
+- **Answer:** the $2.1bn leg is Hardware 3's **5.96% senior notes due Dec 31, 2031**
+  (press release quotes it as "SOFR + 2.13% equivalent"; 5.96% is the fixed coupon).
+  The $1.55bn DDTL shares the same Dec 31, 2031 maturity. Both draw until
+  May 29, 2027. Maturity accelerates if the final Microsoft service fee is paid
+  earlier — contract-matched tenor. Arrangers: Goldman Sachs, JPMorgan; CSC
+  Delaware Trust as admin agent.
+- **Correction:** the May 2026 convert closed at **$3.0bn**, not $2.6bn — a $400m
+  greenshoe was fully exercised at the May 14 closing. Pro-forma convert principal
+  revised $6,345.7m → **$6,745.7m**; capped call cost $174.5m → $201.3m. Flagged
+  in the note's caveats as a deal-size trap (pricing release vs closing release).
+- Pages updated: `iren-capital-structure`, `iren`, `gpu-financing`, `index.md`.
