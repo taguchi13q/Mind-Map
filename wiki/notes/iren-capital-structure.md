@@ -173,6 +173,37 @@ It fully amortizes by FY2029 — short tenor, consistent with 24–36 month GPU
 leases. The balance exceeds the initial $199.8m facility, implying further
 tranches were drawn.
 
+### Where the $33.6m discount comes from
+It is a **reported line item**, not a calculation — the "less: imputed interest"
+row of the 10-Q's finance lease maturity table. By construction it is just
+undiscounted payments less present value:
+
+| | $000 |
+|---|---|
+| Total undiscounted lease payments | 307,849 |
+| Less: present value discount (imputed interest) | (33,592) |
+| **Present value = finance lease liability** | **274,256** |
+
+It ties to within $1k (307,849 − 274,256 = 33,593 vs the 33,592 shown — rounding).
+The four payment rows sum to 307,848, also $1 off the stated total, so the
+rounding is in the filing's own rows.
+
+**What it implies about the lease rate.** Solving for the rate that discounts
+that payment stream to $274,256, from a 3/31/2026 measurement date:
+
+| Payment timing assumed | Implied rate |
+|---|---|
+| Period end | 8.51% |
+| Period midpoint | **10.48%** |
+| Period start | 10.99% |
+
+Since these are monthly lease payments, the midpoint convention is the right one,
+so **~10.5%** is the best estimate. That **corrects an earlier assumption in this
+note**: an 8.00% placeholder was used initially, which would imply a PV of
+$281,428 — $7.2m too high. The real rate is above the "high single digit"
+description attached to the Aug-2025 lease, which makes the contrast with the
+5.96% investment-grade notes sharper still, not softer.
+
 **Caveat:** the $274.3m is the reported finance lease line and may include
 non-GPU finance leases; the filings should be read to isolate the DFS portion.
 
@@ -214,7 +245,8 @@ the two columns that cannot be sourced:
   Every convertible series is **NR**.
 - **Maturity** — all known; see the tables above.
 - **Coupon** — all known. The DDTL is floating, so it is computed as
-  term SOFR + 2.25%.
+  term SOFR + 2.25%. The finance lease rate is derived from the lease maturity
+  table (see above), not assumed.
 - **Interest** = Principal x Coupon, i.e. annual cash coupon at par. It is
   **not** GAAP interest expense: it excludes convertible discount accretion and
   issuance-cost amortization, which for a stack this convert-heavy is a large
@@ -232,8 +264,8 @@ DDTL leg (3.83% + 2.25% = **6.08%**). Cleaner than guessing a rate.
 |---|---|---|---|
 | Convertible notes (6 series) | 6,745,699 | 0.88% | 59,444 |
 | Secured GPU financing (2 legs) | 3,650,000 | 6.01% | 219,400 |
-| GPU finance leases | 274,256 | 8.00% (assumed) | 21,940 |
-| **Total funded debt** | **10,669,955** | **2.82%** | **300,784** |
+| GPU finance leases | 274,256 | 10.48% (derived) | 28,742 |
+| **Total funded debt** | **10,669,955** | **2.88%** | **307,586** |
 
 The 0.88% versus 6.01% split is the whole story of this capital structure: the
 converts are nearly free in cash terms and expensive in equity terms; the secured

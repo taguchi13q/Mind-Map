@@ -106,3 +106,21 @@ Coupon | Interest).
   cached formula values are stored — Excel recalculates on open. Formula ranges
   and arithmetic were verified independently in Python instead.
 - **Note updated:** new "Schedule format" section in `iren-capital-structure`.
+
+## [2026-08-25] query | IREN — provenance of the $33.6m finance lease discount
+
+Challenge: where does the $33.6m lease discount come from? Answered, and it
+surfaced a wrong assumption that has now been corrected.
+- **Provenance:** it is a *reported* line item — the "less: imputed interest" row
+  of the 10-Q finance lease maturity table — not a figure derived here. Ties to
+  within $1k (307,849 - 274,256 = 33,593 vs 33,592 shown; the four payment rows
+  likewise sum to 307,848 vs a stated 307,849, so the rounding is the filing's).
+- **Correction:** solving the payment stream back to the $274,256 PV implies a
+  lease rate of **10.48%** (midpoint timing; 8.51% period-end, 10.99%
+  period-start), not the **8.00%** placeholder used earlier — 8% would imply a PV
+  of $281,428, $7.2m too high. Monthly payments make midpoint the right
+  convention. Total annual interest revised $300,784k -> $307,586k; weighted-average
+  coupon 2.82% -> 2.88%.
+- **Workbook:** added a finance lease discount reconciliation block and replaced
+  the assumed rate with the derived one, with the timing sensitivity documented.
+- Pages updated: `iren-capital-structure`, `wiki/assets/iren-debt-schedule.xlsx`.
