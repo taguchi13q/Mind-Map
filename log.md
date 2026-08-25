@@ -62,3 +62,23 @@ the May 29, 2026 8-K; two corrections applied to `wiki/notes/iren-capital-struct
   revised $6,345.7m → **$6,745.7m**; capped call cost $174.5m → $201.3m. Flagged
   in the note's caveats as a deal-size trap (pricing release vs closing release).
 - Pages updated: `iren-capital-structure`, `iren`, `gpu-financing`, `index.md`.
+
+## [2026-08-25] query | IREN — Dell GPU financing (follow-up)
+
+Follow-up question: is there Dell GPU financing? Yes — and the first version of
+the note had missed it. Material omission corrected.
+- **Answer:** two separate Dell relationships. (a) **Dell as supplier** — ~$9.3bn
+  of GPU purchase commitments: Dell Marketing L.P. ~$5.8bn (Nov 3, 2025), Dell
+  Canada ~$2.3bn and Dell USA ~$1.2bn (both Mar 4, 2026). Capex obligations, not
+  debt. (b) **Dell Financial Services as lender** — $199.8m facility (Nov 5, 2025)
+  structured as a 24-month lease with a $1 purchase option, i.e. a finance lease.
+  Plus an earlier Aug 2025 $102m 36-month GPU lease at a high single-digit rate.
+- **Balance sheet:** finance lease liability $274.3m PV at Mar 31, 2026 ($307.8m
+  undiscounted less $33.6m discount), fully amortizing by FY2029.
+- **Correction:** total funded debt revised ~$10.4bn → **~$10.7bn**. New §3
+  "Dell vendor financing and GPU leases" added; §3 Equity renumbered to §4.
+- **Concept extended:** `gpu-financing` gained a "Vendor financing as the
+  predecessor stage" section — the high-single-digit vendor lease → 5.96%
+  investment-grade progression.
+- **Data gaps added:** the Nov 3/5 2025 and Mar 4 2026 8-Ks.
+- Pages updated: `iren-capital-structure`, `iren`, `gpu-financing`, `index.md`.

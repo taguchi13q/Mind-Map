@@ -49,6 +49,26 @@ expire with the cash flow that services it, which is what makes the ring-fence
 underwritable. Reported as the highest publicly rated GPU financing announced and
 the first done in the U.S. private placement market.
 
+## Vendor financing as the predecessor stage
+
+Before a sponsor can reach the institutional market, GPU capex typically gets
+bridged by the **vendor's own captive finance arm** — Dell Financial Services,
+for [[iren|IREN]]. The pattern:
+
+- Short tenor (24–36 months), matching the vendor's comfort with residual risk.
+- A **$1 or bargain purchase option**, making it a finance lease — on-balance-sheet
+  debt in substance.
+- **High single-digit** pricing, because the lender is underwriting the sponsor
+  and the hardware, not an investment-grade offtaker.
+- Strategically attractive to the vendor: it closes the hardware sale, earns
+  financing spread, and the lease can be syndicated or securitized into the ABS
+  market to recycle capital.
+
+The move from ~high-single-digit vendor leases to **5.96%** investment-grade
+notes is the maturation step. Watching a sponsor's finance lease balance *shrink*
+as a share of funded debt is a good proxy for whether its institutional financing
+channel is actually scaling.
+
 ## The two costs, kept straight
 
 Coverage of these deals routinely blends two different numbers:

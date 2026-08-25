@@ -42,4 +42,4 @@ every ingest and every filed note. (Operating rules: [AGENT.md](./AGENT.md).)
 
 | Page | One-liner | Date |
 |------|-----------|------|
-| [[iren-capital-structure\|IREN — capital structure]] | Full debt stack: ~$6.75bn converts, $3.65bn ring-fenced GPU facility (due Dec 2031), $6bn ATM. | 2026-08-25 |
+| [[iren-capital-structure\|IREN — capital structure]] | Full debt stack (~$10.7bn): ~$6.75bn converts, $3.65bn ring-fenced GPU facility (due Dec 2031), Dell GPU leases, $6bn ATM. | 2026-08-25 |

@@ -28,6 +28,10 @@ financing structure, not the operations, is where most of the story sits.
 - **Microsoft** — multi-billion AI Cloud contract (~$9.7bn reported headline),
   requiring ~$5.81bn of GPU capex. Delivered through subsidiary
   **IE US Hardware 3 LLC**, the borrower under the $3.65bn GPU financing.
+- **Dell** — supplier, not customer. ~$9.3bn of GPU purchase commitments across
+  Dell Marketing L.P. (~$5.8bn, Nov 2025), Dell Canada (~$2.3bn) and Dell USA
+  (~$1.2bn, both Mar 2026). **Dell Financial Services** separately provides GPU
+  lease financing.
 - **NVIDIA** — 5-year, $3.4bn AI Cloud contract plus a broader partnership
   covering up to ~5GW of buildout. NVIDIA received a 5-year right to purchase
   up to 30m ordinary shares at $70/share (up to ~$2.1bn of potential equity).
@@ -40,7 +44,8 @@ financing structure, not the operations, is where most of the story sits.
 See [[iren-capital-structure]] for the full instrument-by-instrument breakdown.
 The short version: ~$6.75bn of unsecured convertible notes at the parent, a
 $3.65bn investment-grade secured GPU facility (both legs due Dec 31, 2031) at an
-isolated subsidiary, and a $6bn ATM equity program.
+isolated subsidiary, $274.3m of Dell Financial Services GPU finance leases, and a
+$6bn ATM equity program. ~$10.7bn of funded debt when fully drawn.
 
 ## Fiscal calendar
 

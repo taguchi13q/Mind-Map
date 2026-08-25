@@ -24,11 +24,19 @@ IREN runs a deliberately **two-tier** structure:
    investment-grade facility at **IE US Hardware 3 LLC**, secured by the GPUs,
    the subsidiary's equity, and the Microsoft cash flows — isolated from the
    holdco converts.
-3. **Equity — a $6bn ATM plus opportunistic blocks.** Used both to fund capex
+3. **Vendor / GPU lease financing — Dell Financial Services.** A small but
+   structurally distinct layer: short-tenor finance leases on GPUs, used as the
+   bridge before institutional financing existed. $274.3m at March 31, 2026.
+4. **Equity — a $6bn ATM plus opportunistic blocks.** Used both to fund capex
    and, notably, to *retire* convertible debt.
 
-Total funded debt is roughly **$10bn** once the GPU facility is fully drawn
-(~$6.35bn converts + $3.65bn secured), against ~$2.6bn cash (April 30, 2026).
+Total funded debt is roughly **$10.7bn** once the GPU facility is fully drawn
+(~$6.75bn converts + $3.65bn secured + $0.27bn finance leases), against ~$2.6bn
+cash (April 30, 2026).
+
+IREN's own framing: **$9.3bn of funding secured in eight months** across four
+buckets — customer prepayments, convertible notes, **GPU leasing**, and GPU
+financing. The leasing bucket is the one most often left out of summaries.
 
 ## 1. Convertible notes (senior unsecured, holdco)
 
@@ -121,7 +129,54 @@ money; 3.31% is the blended cost of the whole funding package.
 associated GPU capex, versus the lower prepayment share embedded in the
 Microsoft deal. Better terms as IREN's counterparty set broadens.
 
-## 3. Equity
+## 3. Dell vendor financing and GPU leases
+
+Distinguish two things that get conflated — **Dell as supplier** and **Dell
+Financial Services as lender**.
+
+### Dell as supplier (purchase commitments, not debt)
+- **Nov 3, 2025** — Dell Marketing L.P., ~**$5.8bn** of GPUs and ancillary
+  products/services, delivered in tranches from March 2026. This is the hardware
+  behind the Microsoft/Horizon GB300 deployment at Childress, Texas.
+- **Mar 4, 2026** — **Dell Canada Inc.** ~**$2.3bn**, and **Dell Marketing L.P.
+  (Dell USA)** ~**$1.2bn**, both delivering in phases through H2 2026.
+- Roughly **$9.3bn** of Dell purchase commitments in total. These are capex
+  obligations, not borrowings — but they are what the debt stack exists to fund.
+
+### Dell Financial Services as lender (actual debt)
+- **Nov 5, 2025** — financing arrangements with **Dell Financial Services** for
+  a portion of the GPU orders: **$199.8m**, structured as a **24-month lease**
+  with a **$1 purchase option** at IREN's sole discretion at maturity.
+- The $1 bargain purchase option makes this a **finance lease**, not an operating
+  lease — it is on-balance-sheet debt in substance and in accounting.
+
+### Earlier GPU lease (Aug 2025)
+- **$102m** against a prior purchase of NVIDIA Blackwell B200/B300 GPUs,
+  structured as a **36-month lease for 100% of purchase price** at a **high
+  single-digit interest rate**. Lessor not named in the release.
+- Note the pricing contrast: high-single-digit on a 2025 vendor lease versus
+  **5.96%** on the 2026 investment-grade notes. That spread compression is the
+  whole argument for the [[gpu-financing|ring-fenced structure]].
+
+### Where it lands on the balance sheet
+**Finance lease liability at March 31, 2026: $274.3m** present value —
+$307.8m of undiscounted payments less a $33.6m discount. Undiscounted schedule:
+
+| FY | Payment |
+|---|---|
+| FY2026 | $36.0m |
+| FY2027 | $144.0m |
+| FY2028 | $98.7m |
+| FY2029 | $29.2m |
+
+It fully amortizes by FY2029 — short tenor, consistent with 24–36 month GPU
+leases. The balance exceeds the initial $199.8m facility, implying further
+tranches were drawn.
+
+**Caveat:** the $274.3m is the reported finance lease line and may include
+non-GPU finance leases; the filings should be read to isolate the DFS portion.
+
+## 4. Equity
 
 - **~341m** ordinary shares outstanding at March 31, 2026; **~357m** on more
   recent counts.
@@ -148,6 +203,10 @@ Microsoft deal. Better terms as IREN's counterparty set broadens.
   important question about the company.
 - **Prepayment percentage on new contracts** — 45% and rising is what pushes
   blended funding cost down.
+- **Whether GPU leasing keeps shrinking as a share.** Dell Financial Services
+  paper was the bridge; at 5.96% institutional money the vendor lease is the
+  expensive option. A growing finance lease balance would suggest the
+  investment-grade channel isn't scaling as planned.
 - **The $6bn ATM** — how fast it is used is the dilution clock.
 
 ## Contradictions & caveats
@@ -164,6 +223,9 @@ Microsoft deal. Better terms as IREN's counterparty set broadens.
 - A "debt-to-equity of 0.34" figure circulates in coverage; it predates the
   May–June 2026 additions of $2.6bn converts and $3.65bn secured debt and should
   not be used as current.
+- **Omission corrected 2026-08-25:** the first version of this note covered only
+  converts and the $3.65bn facility, and missed the Dell Financial Services
+  lease layer entirely. Total funded debt revised ~$10.4bn → **~$10.7bn**.
 - Balance-sheet detail is stated as of **March 31, 2026** (Q3 FY26); the FY2026
   10-K (year ended June 30, 2026) may not be filed yet as of this writing, so
   post-quarter items are from press releases rather than audited statements.
@@ -173,6 +235,9 @@ Microsoft deal. Better terms as IREN's counterparty set broadens.
 Worth ingesting into `raw/` to put this on a citable footing:
 - IREN Form 10-Q for the quarter ended March 31, 2026
 - IREN Form 10-K FY2025 (and FY2026 when filed)
+- The Nov 3/5, 2025 8-K covering the Dell Marketing purchase agreement and the
+  Dell Financial Services lease
+- The Mar 4, 2026 8-K covering the Dell Canada / Dell USA purchase documentation
 - The June 1, 2026 GPU financing press release and the related 8-K
   (IE US Hardware 3 LLC financing agreements, May 2026)
 
