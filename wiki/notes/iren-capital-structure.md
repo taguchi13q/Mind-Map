@@ -192,6 +192,56 @@ non-GPU finance leases; the filings should be read to isolate the DFS portion.
 - **Convert conversion overhang:** ~35.6m shares at $73.07 from the 2033B notes
   alone, hedged by capped calls to $110.30.
 
+## Schedule format (book value / ask / market value / rating / maturity / coupon / interest)
+
+A populated workbook lives at `wiki/assets/iren-debt-schedule.xlsx`. Structure and
+the two columns that cannot be sourced:
+
+- **Principal / Commitment** — added ahead of the requested columns because
+  nothing downstream computes without a notional. Book value is *not* a
+  substitute: the converts carry at amortized cost net of unamortized issuance
+  costs, so book value < principal.
+- **Book value as of 6/30/2026** — **not obtainable.** IREN's fiscal year ends
+  June 30 and the FY2026 10-K was not filed as of 2026-08-25. Reference points
+  from the 3/31/2026 10-Q: convertible notes payable $3.69bn, finance lease
+  liability $274.3m.
+- **Ask Price** — **not obtainable from public sources.** The converts are 144A;
+  the Hardware 3 notes are a private placement. Needs a dealer run, Bloomberg or
+  TRACE. Quoted as a percentage of par.
+- **Market Value** = Principal x Ask Price / 100.
+- **Rating** — only the Hardware 3 legs are rated (Fitch A / DBRS A (low)), and
+  those ratings attach to the **ring-fenced subsidiary**, not to IREN Limited.
+  Every convertible series is **NR**.
+- **Maturity** — all known; see the tables above.
+- **Coupon** — all known. The DDTL is floating, so it is computed as
+  term SOFR + 2.25%.
+- **Interest** = Principal x Coupon, i.e. annual cash coupon at par. It is
+  **not** GAAP interest expense: it excludes convertible discount accretion and
+  issuance-cost amortization, which for a stack this convert-heavy is a large
+  omission.
+
+### Deriving term SOFR from the disclosures
+The $2.1bn notes are disclosed both as a **5.96% fixed coupon** and as
+"**SOFR + 2.13% equivalent**" at the 5/29/2026 pricing. Those two facts imply
+**term SOFR = 3.83%** at pricing, which is the rate used to mark the floating
+DDTL leg (3.83% + 2.25% = **6.08%**). Cleaner than guessing a rate.
+
+### Summary output
+
+| Layer | Principal ($000) | Wtd-avg coupon | Annual interest ($000) |
+|---|---|---|---|
+| Convertible notes (6 series) | 6,745,699 | 0.88% | 59,444 |
+| Secured GPU financing (2 legs) | 3,650,000 | 6.01% | 219,400 |
+| GPU finance leases | 274,256 | 8.00% (assumed) | 21,940 |
+| **Total funded debt** | **10,669,955** | **2.82%** | **300,784** |
+
+The 0.88% versus 6.01% split is the whole story of this capital structure: the
+converts are nearly free in cash terms and expensive in equity terms; the secured
+GPU debt is the reverse.
+
+**Excluded deliberately:** Dell purchase commitments (~$9.3bn) are capex
+obligations, not debt.
+
 ## What to watch
 
 - **The DDTL draw schedule** — $1.55bn of capacity expiring May 29, 2027, against
