@@ -25,3 +25,24 @@ Source `0001` (`raw/0001-llm-wiki-pattern.md`) — the founding idea file.
 - **Index:** added source, 4 entities, 4 concepts.
 - **Contradictions:** none (foundational source).
 - Pages touched: 11 (1 source + 8 topic + overview + index).
+
+## [2026-08-25] query | IREN capital structure — GPU financing and all debt
+
+Question: what is IREN's capital structure, including GPU financing and all debt?
+The wiki had nothing on IREN, so this was answered from web research (SEC filings
+and company press releases) rather than from `raw/`.
+- **Note created:** `wiki/notes/iren-capital-structure.md` — instrument-by-instrument
+  breakdown: six convertible note series (~$6.35bn principal pro-forma), the
+  $3.65bn IE US Hardware 3 LLC GPU facility, and the equity layer ($6bn ATM,
+  Dec 2025 registered direct, NVIDIA share right).
+- **Entity created:** `iren` (IREN Limited).
+- **Concept created:** `gpu-financing`.
+- **Overview:** added an "AI infrastructure finance" cluster + 2 open questions.
+- **Index:** +1 entity, +1 concept, +1 note; stats line updated.
+- **Contradictions flagged:** conflicting market-cap figures from the same
+  aggregator ($21.43bn Jun 22 vs $12.02bn Jul 17, 2026); coverage conflating the
+  Dec 2025 1.00% 2033A notes with the May 2026 1.00% 2033B notes; a stale
+  debt-to-equity 0.34 figure predating the May–June 2026 raises.
+- **Data gaps recorded:** no `raw/` sources yet — the FY26 Q3 10-Q, FY2025 10-K,
+  the Jun 1 2026 GPU financing release and the Hardware 3 8-K should be ingested.
+- Pages touched: 5 (2 created topic pages + 1 note + overview + index).

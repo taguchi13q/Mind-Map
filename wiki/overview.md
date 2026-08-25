@@ -3,7 +3,7 @@ title: Overview
 type: overview
 tags: [meta, map]
 created: 2026-06-30
-updated: 2026-06-30
+updated: 2026-08-25
 sources: [0001]
 ---
 
@@ -37,6 +37,17 @@ causes humans to abandon wikis, finally realizing [[vannevar-bush|Vannevar Bush]
 - **Lineage:** [[vannevar-bush|Vannevar Bush]] → [[memex|Memex]] → LLM Wiki.
 - **Tooling:** [[obsidian|Obsidian]] (reading IDE), [[qmd]] (search at scale).
 
+### Second cluster: AI infrastructure finance
+
+Started 2026-08-25 from a query rather than an ingest, so it is web-sourced and
+not yet backed by anything in `raw/`.
+
+- **Company:** [[iren|IREN Limited]] — powered land → data centers → AI cloud.
+- **Analysis:** [[iren-capital-structure]] — the two-tier structure of unsecured
+  holdco converts over ring-fenced, contract-backed subsidiary debt.
+- **Technique:** [[gpu-financing]] — how GPU capex gets funded at investment
+  grade by underwriting the offtaker instead of the sponsor.
+
 ## Open questions / where to grow next
 
 These are candidate threads to pursue with new sources (the wiki is otherwise
@@ -46,3 +57,7 @@ single-source so far):
 - Concrete batch-ingest vs. supervised-ingest tradeoffs.
 - Examples of domain-specific schemas (research, reading companion, personal).
 - What does a mature lint pass surface on a large wiki?
+- Does the [[gpu-financing]] ring-fence template repeat beyond IREN's Microsoft
+  contract — and do other AI infrastructure sponsors copy it?
+- Should query-originated clusters like the IREN one get retroactive `raw/`
+  sources, or is a web-cited note enough? (Schema question for [[AGENT.md]].)

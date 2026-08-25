@@ -1,0 +1,67 @@
+---
+title: GPU financing
+type: concept
+aliases: [GPU-backed debt, GPU asset financing, AI infrastructure financing]
+tags: [finance, ai-infrastructure, structured-finance, debt]
+created: 2026-08-25
+updated: 2026-08-25
+sources: []
+---
+
+Asset-backed debt raised specifically against a fleet of GPUs and the contracted
+cash flows those GPUs generate — the financing technique that lets AI
+infrastructure companies buy billions of dollars of accelerators without funding
+them from equity.
+
+## Overview
+
+The structural problem: GPUs are enormous, front-loaded capex with a debated
+useful life, bought by companies far smaller than the checks they are writing.
+Funding them at the parent means equity dilution or expensive unsecured debt.
+
+The solution that has emerged is **contract-backed ring-fencing**: drop the GPUs
+into a bankruptcy-remote subsidiary, pledge the hardware, the subsidiary's equity,
+and the customer's payment stream, and let lenders underwrite the *customer's*
+credit rather than the sponsor's. If the offtaker is investment grade, the debt
+can be too — even when the sponsor is not.
+
+## The ingredients
+
+- **A ring-fenced borrower** — a subsidiary holding only the hardware and the contract.
+- **A creditworthy offtaker** — the debt rating tracks the customer, not the sponsor.
+- **Customer prepayments** — zero-cost capital that shrinks the amount to borrow
+  and pulls the blended funding cost well below the debt coupon.
+- **A delayed draw term loan (DDTL)** — capacity committed now, drawn as hardware
+  is delivered, so interest isn't paid on idle money.
+- **Hedges** — on floating rates and, distinctively for data centers, on power costs.
+- **DSCR covenants** — the cash-flow coverage test lenders actually police.
+
+## Worked example: IREN's Hardware 3 facility
+
+[[iren|IREN]]'s $3.65bn facility (closed June 1, 2026) is the reference
+transaction — see [[iren-capital-structure]] for full terms. $2.10bn private
+placement plus a $1.55bn DDTL, 6.00% blended cost of debt, rated **Fitch A /
+DBRS A (low)**, secured on the GPUs, the subsidiary's equity and the Microsoft
+cash flows. Reported as the highest publicly rated GPU financing announced and
+the first done in the U.S. private placement market.
+
+## The two costs, kept straight
+
+Coverage of these deals routinely blends two different numbers:
+
+- **Cost of debt** — what the borrowed money costs. IREN: 6.00%.
+- **Blended cost of funding** — debt plus prepayments plus equity, weighted.
+  IREN: 3.31%.
+
+The gap between them is precisely the value of customer prepayments. A rising
+prepayment share is the cheapest possible improvement to a GPU financing.
+
+## Related
+
+- [[iren|IREN Limited]] — the sponsor
+- [[iren-capital-structure]] — where this sits in a full capital structure
+
+## Sources
+
+Web research, August 2026 — no `raw/` source ingested yet. Citations in
+[[iren-capital-structure]].

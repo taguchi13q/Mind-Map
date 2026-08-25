@@ -1,0 +1,172 @@
+---
+title: IREN — capital structure (as of August 2026)
+type: note
+aliases: [IREN capital structure, IREN debt stack]
+tags: [finance, capital-structure, debt, ai-infrastructure, query-output]
+created: 2026-08-25
+updated: 2026-08-25
+sources: []
+---
+
+A full walk of [[iren|IREN Limited]]'s capital structure — every debt instrument,
+the ring-fenced [[gpu-financing|GPU financing]], and the equity layer — as of
+August 25, 2026. Built from SEC filings and company press releases; **not yet
+backed by an ingested `raw/` source** (see Data gaps).
+
+## The shape of it
+
+IREN runs a deliberately **two-tier** structure:
+
+1. **Parent / holdco — unsecured convertible notes.** ~$6.35bn of principal
+   across six series, all senior unsecured, all with capped calls to blunt
+   dilution. This is the flexible, cheap-coupon, equity-linked layer.
+2. **Subsidiary — secured, ring-fenced GPU financing.** A $3.65bn
+   investment-grade facility at **IE US Hardware 3 LLC**, secured by the GPUs,
+   the subsidiary's equity, and the Microsoft cash flows — isolated from the
+   holdco converts.
+3. **Equity — a $6bn ATM plus opportunistic blocks.** Used both to fund capex
+   and, notably, to *retire* convertible debt.
+
+Total funded debt is roughly **$10bn** once the GPU facility is fully drawn
+(~$6.35bn converts + $3.65bn secured), against ~$2.6bn cash (April 30, 2026).
+
+## 1. Convertible notes (senior unsecured, holdco)
+
+| Series | Coupon | Maturity | Principal | Notes |
+|---|---|---|---|---|
+| 2029 | 3.50% | Dec 15, 2029 | $233.4m | Stub; ~$316.6m repurchased Dec 2025 |
+| 2030 | 3.25% | Jun 15, 2030 | $212.3m | Stub; ~$227.7m repurchased Dec 2025. Initial conversion price ~$16.81 |
+| 2031 | 0.00% | Jul 1, 2031 | $1,000.0m | Zero-coupon |
+| 2032 | 0.25% | Jun 1, 2032 | $1,150.0m | Dec 2025 deal ($1.0bn + $150m greenshoe) |
+| 2033A | 1.00% | Jun 1, 2033 | $1,150.0m | Dec 2025 deal ($1.0bn + $150m greenshoe) |
+| 2033B | 1.00% | Dec 1, 2033 | $2,600.0m | Priced May 12, 2026; settled May 14, 2026 |
+
+- **Subtotal at March 31, 2026:** $3,745.7m principal ($3.69bn carrying value).
+- **Pro-forma including the May 2026 2033B notes: ~$6,345.7m principal.**
+- Weighted-average cash coupon is very low — roughly **0.7%** — because the
+  2031/2032/2033 series price at 0–1.00%. IREN is paying for capital in
+  optionality, not interest.
+
+### The May 2026 2033B notes ($2.6bn)
+- Upsized from $2.0bn. Senior unsecured, 1.00%, matures Dec 1, 2033.
+- Initial conversion rate 13.6848 shares per $1,000 → **conversion price
+  ~$73.07**, a 32.5% premium to the $55.15 close on May 11, 2026.
+- **Capped call** cost $174.5m of proceeds; cap price **$110.30** (100% premium).
+  Effectively pushes economic dilution out to $110.30.
+- Proceeds: capped calls plus general corporate purposes / working capital.
+
+### The December 2025 refinancing (worth understanding)
+A single coordinated three-legged trade on Dec 3, 2025:
+- Priced **$2.0bn** of new converts (2032 + 2033A, later $2.3bn with greenshoes)
+  at 0.25% / 1.00%.
+- Priced a **registered direct equity offering**: 39,699,102 shares at $41.12 =
+  **~$1,632.4m gross**.
+- Used the equity proceeds to **repurchase $544.3m** of old, expensive,
+  low-strike paper — ~$316.6m of the 3.50% 2029s and ~$227.7m of the 3.25%
+  2030s.
+
+The logic: the 2029/2030 notes had conversion prices set when the stock was in
+the teens (2030s at ~$16.81), so they were deep in the money and effectively
+equity already. Buying them back with fresh equity at $41.12 converted a
+near-certain low-strike dilution into a known, higher-priced one, and reset the
+convert stack to strikes of $73+.
+
+## 2. GPU financing — $3.65bn investment grade (secured, ring-fenced)
+
+Closed **June 1, 2026**, at subsidiary **IE US Hardware 3 LLC**, to fund the
+Microsoft AI Cloud contract. This is the centerpiece.
+
+**Structure**
+- **$2.10bn U.S. private placement** — fixed rate, equivalent to **SOFR + 2.13%**
+- **$1.55bn delayed draw term loan (DDTL)** — floating, **SOFR + 2.25%**,
+  drawable in tranches until **May 29, 2027**
+- **Blended cost of debt: 6.00%**
+
+**Ratings** — **Fitch A** and **DBRS A (low)**. Billed as the highest publicly
+rated GPU financing announced to date, and the first GPU financing done in the
+U.S. private placement market.
+
+**Security & covenants**
+- Secured by Hardware 3's **assets** (the GPUs), its **equity**, and the
+  **Microsoft-related cash flows** — a genuine ring-fence, not a holdco guarantee.
+- Minimum **debt service coverage ratio** covenants.
+- **Hedged** on both interest rates (on the floating DDTL) and power costs.
+
+**Why the 3.31% headline matters**
+The facility plus Microsoft customer prepayments funds **$5.59bn of the $5.81bn
+(~96%)** of GPU capex under the contract. Because a large slice is prepayment
+(zero-cost customer capital) rather than debt, the **average financing cost is
+3.31%** even though the *debt* costs 6.00%. Those are two different numbers and
+are frequently conflated in coverage — 6.00% is the real cost of the borrowed
+money; 3.31% is the blended cost of the whole funding package.
+
+**The July 2026 contracts improve on this:** prepayments there run ~45% of
+associated GPU capex, versus the lower prepayment share embedded in the
+Microsoft deal. Better terms as IREN's counterparty set broadens.
+
+## 3. Equity
+
+- **~341m** ordinary shares outstanding at March 31, 2026; **~357m** on more
+  recent counts.
+- **ATM program:** an Aug 28, 2025 shelf for $1bn was fully used —
+  **66,707,732 shares for $1bn**. On **March 4, 2026** it was replaced with an
+  amended and restated sales agreement for up to **$6bn**, a large standing
+  dilution facility earmarked for data-center expansion, hardware and working
+  capital.
+- **Dec 2025 registered direct:** 39.7m shares at $41.12 (~$1.63bn), used for the
+  convert repurchase above.
+- **NVIDIA share right:** 5-year right to buy up to 30m shares at **$70**
+  (~$2.1bn if exercised) — a potential future equity injection, not current debt.
+- **Convert conversion overhang:** ~35.6m shares at $73.07 from the 2033B notes
+  alone, hedged by capped calls to $110.30.
+
+## What to watch
+
+- **The DDTL draw schedule** — $1.55bn undrawn capacity expiring May 29, 2027.
+- **Whether the Hardware 3 template repeats.** If the NVIDIA and July 2026
+  contracts get their own ring-fenced A-rated facilities, IREN has found a
+  repeatable, non-dilutive way to fund GPU capex — arguably the single most
+  important question about the company.
+- **Prepayment percentage on new contracts** — 45% and rising is what pushes
+  blended funding cost down.
+- **The $6bn ATM** — how fast it is used is the dilution clock.
+
+## Contradictions & caveats
+
+- **Market cap figures conflict badly** across aggregators — one source reports
+  $21.43bn as of June 22, 2026 and $12.02bn as of July 17, 2026. Both are cited
+  by the same aggregator; at least one is wrong or mislabeled. Not relied on here.
+- Some coverage describes the May 2026 $2.6bn deal as "the 2033 notes,"
+  conflating it with the Dec 2025 1.00% 2033A notes. They are **separate series**
+  with different maturities (Jun 1, 2033 vs Dec 1, 2033) and different strikes.
+- A "debt-to-equity of 0.34" figure circulates in coverage; it predates the
+  May–June 2026 additions of $2.6bn converts and $3.65bn secured debt and should
+  not be used as current.
+- Balance-sheet detail is stated as of **March 31, 2026** (Q3 FY26); the FY2026
+  10-K (year ended June 30, 2026) may not be filed yet as of this writing, so
+  post-quarter items are from press releases rather than audited statements.
+
+## Data gaps
+
+Worth ingesting into `raw/` to put this on a citable footing:
+- IREN Form 10-Q for the quarter ended March 31, 2026
+- IREN Form 10-K FY2025 (and FY2026 when filed)
+- The June 1, 2026 GPU financing press release and the related 8-K
+  (IE US Hardware 3 LLC financing agreements, May 2026)
+
+## Related
+
+- [[iren|IREN Limited]] — the company
+- [[gpu-financing]] — the financing technique
+
+## Source URLs
+
+- [IREN Form 10-Q, quarter ended March 31, 2026](https://www.sec.gov/Archives/edgar/data/0001878848/000187884826000026/iren-20260331.htm)
+- [IREN Form 10-K FY2025](https://www.sec.gov/Archives/edgar/data/1878848/000187884825000063/iren-20250630.htm)
+- [IREN Closes $3.65bn Investment-Grade GPU Financing (Jun 1, 2026)](https://www.globenewswire.com/news-release/2026/06/01/3304211/0/en/iren-closes-3-65bn-investment-grade-gpu-financing.html)
+- [IREN Prices Upsized $2.6 Billion Convertible Notes Offering (May 12, 2026)](https://www.sec.gov/Archives/edgar/data/1878848/000114036126020669/ef20073131_ex99-1.htm)
+- [IREN Announces Pricing of Ordinary Shares Offering to Fund the Repurchase of Convertible Notes (Dec 3, 2025)](https://www.globenewswire.com/news-release/2025/12/03/3198699/0/en/IREN-Announces-Pricing-of-Ordinary-Shares-Offering-to-Fund-the-Repurchase-of-Convertible-Notes.html)
+- [IREN Business Update and Q3 FY26 Results (May 7, 2026)](https://www.globenewswire.com/news-release/2026/05/07/3290719/0/en/iren-business-update-and-q3-fy26-results.html)
+- [IREN Signs $2.8bn in New Customer Contracts (Jul 20, 2026)](https://www.globenewswire.com/news-release/2026/07/20/3329624/0/en/IREN-Signs-2-8bn-in-New-Customer-Contracts-with-Leading-AI-Developers-Raises-2026-ARR-Target-to-over-4bn.html)
+- [IREN increases ATM to $6 billion (Mar 4, 2026)](https://www.investing.com/news/sec-filings/iren-limited-increases-ordinary-share-offering-to-6-billion-under-sales-agreement-93CH-4542550)
+- [IE US Hardware 3 LLC financing agreements 8-K (May 2026)](https://www.sec.gov/Archives/edgar/data/1878848/000114036126023427/ef20075181_8k.htm)
