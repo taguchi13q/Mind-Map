@@ -82,3 +82,27 @@ the note had missed it. Material omission corrected.
   investment-grade progression.
 - **Data gaps added:** the Nov 3/5 2025 and Mar 4 2026 8-Ks.
 - Pages updated: `iren-capital-structure`, `iren`, `gpu-financing`, `index.md`.
+
+## [2026-08-25] query | IREN — debt schedule in book value / ask / market value format
+
+Follow-up: express the capital structure in a holdings-schedule column layout
+(Book value as of 6/30/2026 | Ask Price | Market Value | Rating | Maturity |
+Coupon | Interest).
+- **Created:** `wiki/assets/iren-debt-schedule.xlsx` — 9 instruments across three
+  layers, subtotals and total, formula-driven (Market Value = Principal x Ask/100;
+  Interest = Principal x Coupon; wtd-avg coupon = Interest / Principal).
+- **Added a Principal/Commitment column** ahead of the requested set — book value
+  cannot serve as the notional because the converts carry net of unamortized
+  issuance costs.
+- **Two columns are unsourceable and left as flagged yellow inputs:** book value
+  at 6/30/2026 (FY2026 10-K not filed as of this date) and ask price (144A /
+  private placement paper, needs a dealer run or TRACE).
+- **Derivation recorded:** term SOFR = 3.83%, implied by the $2.1bn notes' 5.96%
+  fixed coupon against the disclosed "SOFR + 2.13% equivalent" — used to mark the
+  floating DDTL leg at 6.08% rather than guessing a rate.
+- **Totals:** principal $10,669,955k; annual cash coupon $300,784k; wtd-avg 2.82%
+  (converts 0.88%, secured GPU 6.01%, leases 8.00% assumed).
+- **Verification note:** LibreOffice could not run in this environment, so no
+  cached formula values are stored — Excel recalculates on open. Formula ranges
+  and arithmetic were verified independently in Python instead.
+- **Note updated:** new "Schedule format" section in `iren-capital-structure`.
